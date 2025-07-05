@@ -8,3 +8,11 @@ Control of reserve products:
 * crud products
 * crud categories
 *gives api for order and payment service.
+
+## Entities
+1. products
+2. product categories
+3. warehauses
+4. reservations
+5. reservation items
+6. stok availability
